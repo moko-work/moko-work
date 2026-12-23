@@ -1,16 +1,28 @@
-## Hi there 👋
+[日本語版はこちら](README-jp.md)
 
-<!--
-**moko-work/moko-work** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# moko-work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building small tools and turning ideas into working projects.
+
+![Skills](https://skillicons.dev/icons?i=py,js,ts,html,css,swift,git,github&theme=dark)
+
+</div>
+
+## Activity
+
+- Prototyping new ideas
+- Building and maintaining tools and apps
+- Improving existing projects based on feedback
+- Writing documentation in English and Japanese
+
+## Stats
+
+[![GitHub stats](images/userstats.svg)](https://github.com/cicirello/user-statistician)
+
+## Repositories
+
+Projects here start as experiments and are refined through testing and feedback.
+
+Each repository includes an English `README.md` and a Japanese `README-jp.md`.
