@@ -1,0 +1,36 @@
+name: 統計カード更新
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 英語版の統計カードを生成
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/userstats.svg
+          colors: dark
+          include-title: false
+          locale: en
+          commit-message: 統計カードを更新
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 日本語版の統計カードを生成
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/userstats-ja.svg
+          colors: dark
+          include-title: false
+          locale: ja
+          commit-message: 統計カードを更新
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
